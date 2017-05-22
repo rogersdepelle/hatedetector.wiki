@@ -1,8 +1,5 @@
 ### Set Up Django with Postgres, Nginx, and Gunicorn on Ubuntu 16.04
 
-```
-
-
 ### Basic packages
 ```
 locale-gen en_US en_US.UTF-8 pt_BR.UTF-8
